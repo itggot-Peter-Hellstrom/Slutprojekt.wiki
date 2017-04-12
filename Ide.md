@@ -1,0 +1,1 @@
+Kunna ändra väder och temperatur
